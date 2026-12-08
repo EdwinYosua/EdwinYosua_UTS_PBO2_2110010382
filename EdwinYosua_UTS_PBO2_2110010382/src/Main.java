@@ -13,12 +13,12 @@ public class Main {
         DbCRUD crud = new DbCRUD();
     
         Statement stmt = crud.getConnection().createStatement();
-        
-        String sqlJenis = "INSERT INTO jenis_wisata (id_jenis, jenis_wisata) "
-                        + "VALUES ('1', 'Wisata Pantai')";
-        
-        int i = stmt.executeUpdate(sqlJenis);
-        
-        System.out.println("Jumlah Jenis Wisata Yang Disimpan saat ini : " + i);
+//        
+//        String sqlJenis = "INSERT INTO jenis_wisata (id_jenis, jenis_wisata) "
+//                        + "VALUES ('1', 'Wisata Pantai')";
+//        
+//        int i = stmt.executeUpdate(sqlJenis);
+//        
+//        System.out.println("Jumlah Jenis Wisata Yang Disimpan saat ini : " + i);
     }
 }
